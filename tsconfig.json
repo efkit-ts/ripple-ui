@@ -8,8 +8,13 @@
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": [
+        "./src/*"
+      ]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsrx"]
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsrx"
+  ]
 }

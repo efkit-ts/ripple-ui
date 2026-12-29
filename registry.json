@@ -4,16 +4,36 @@
   "homepage": "https://github.com/efkit-ts/ripple-ui",
   "items": [
     {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "Utils",
+      "description": "The cn() class merge helper: clsx + tailwind-merge.",
+      "dependencies": ["clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "src/lib/utils.ts",
+          "type": "registry:lib",
+          "target": "@lib/utils.lib.ts"
+        }
+      ]
+    },
+    {
       "name": "button",
       "type": "registry:ui",
       "title": "Button",
-      "description": "shadcn/ui Button for Ripple: cva variants, twMerge class merging and a slot-based classNames override. Self-contained so no alias or import rewriting is needed.",
-      "dependencies": ["class-variance-authority", "clsx", "tailwind-merge"],
+      "description": "shadcn/ui Button for Ripple: cva variants, twMerge class merging and a slot-based classNames override.",
+      "dependencies": ["class-variance-authority"],
+      "registryDependencies": ["@ripple-ui/utils"],
       "files": [
         {
           "path": "src/components/ui/button.tsrx",
           "type": "registry:ui",
           "target": "@ui/button.tsrx"
+        },
+        {
+          "path": "src/components/ui/button.shared.ts",
+          "type": "registry:lib",
+          "target": "@ui/button.shared.ts"
         }
       ]
     }
