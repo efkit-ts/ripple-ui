@@ -5,7 +5,9 @@ shadcn/ui-style components for [Ripple](https://github.com/trueadm/ripple), dist
 
 Components mirror shadcn/ui's default `new-york` look and use `cva`, Tailwind CSS and
 `tailwind-merge`. Every component accepts `className` plus slot-based `classNames` overrides
-(Mantine-style), and accessibility attributes modeled on `react-aria`.
+(Mantine-style), and accessibility attributes modeled on `react-aria`. Components are
+self-contained `.tsrx` files (no internal alias imports), because shadcn's import transformer
+only rewrites `.ts`/`.tsx` imports.
 
 ## Usage
 
