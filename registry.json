@@ -1,0 +1,31 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "ripple-ui",
+  "homepage": "https://github.com/efkit-ts/ripple-ui",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "shadcn/ui Button for Ripple: cva variants, twMerge class merging and a slot-based classNames override.",
+      "dependencies": ["class-variance-authority", "clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "src/components/ui/button.tsrx",
+          "type": "registry:ui",
+          "target": "@ui/button.tsrx"
+        },
+        {
+          "path": "src/lib/button-variants.lib.ts",
+          "type": "registry:lib",
+          "target": "@lib/button-variants.lib.ts"
+        },
+        {
+          "path": "src/lib/cn.lib.ts",
+          "type": "registry:lib",
+          "target": "@lib/cn.lib.ts"
+        }
+      ]
+    }
+  ]
+}
