@@ -1,7 +1,7 @@
 import type { Children } from "ripple";
-import type { ButtonVariants } from "../../lib/button-variants.lib";
-import { buttonVariants } from "../../lib/button-variants.lib";
-import { cn } from "../../lib/cn.lib";
+import type { ButtonVariants } from "@/lib/button-variants.lib";
+import { buttonVariants } from "@/lib/button-variants.lib";
+import { cn } from "@/lib/cn.lib";
 
 export interface ButtonProps extends ButtonVariants {
 	readonly type?: "button" | "submit" | "reset";
